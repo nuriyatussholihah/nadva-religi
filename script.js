@@ -177,8 +177,8 @@ document.addEventListener('DOMContentLoaded', () => {
     const navItems = document.querySelectorAll('.nav-links a');
 
     const scrollSpyOptions = {
-        threshold: 0.3, // 30% of the section needs to be visible
-        rootMargin: "-20% 0px -20% 0px" // Adjusted to trigger closer to the center of the screen
+        threshold: 0.15, // Lowered threshold for very tall sections on mobile
+        rootMargin: "-40% 0px -40% 0px" // Only trigger when a section passes through the middle 20% of the screen
     };
 
     const scrollSpyObserver = new IntersectionObserver((entries) => {
